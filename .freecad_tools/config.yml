@@ -4,5 +4,5 @@ export:
     body_source: config
     bodies:
       - Body
-      - Body001
+      - Bdy001
     output: prints/example.3mf
