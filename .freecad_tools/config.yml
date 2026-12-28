@@ -1,27 +1,8 @@
----
 export:
-  - name: my_named_export
-    metadata:
-      Project: "Demo Project metadata"
-      Version: "1.0.0-demo"
-      Author: "Demo Author"
-    body_source: config
+  - name: example
     source: example.FCStd
+    body_source: config
     bodies:
       - Body
       - Body001
-    output: prints/demo_export.3mf
-    techdraw_source: all
-    techdraw:
-      output_dir: docs
-      format: pdf
-      instructions: INSTRUCTIONS.md
-    bom:
-      source: assembly
-      output: docs/bom.csv
-    screenshot_source: export
-    screenshots:
-      enabled: true
-      output_dir: docs/images
-      views: [isometric, front]
-      format: png
+    output: prints/example.3mf
